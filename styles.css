@@ -1,0 +1,39 @@
+html {
+    background-color: antiquewhite;
+}
+
+.site-nav {
+    list-style-type: none;
+    padding: 0;
+    display:flex;
+    justify-content: space-evenly; 
+}
+
+.site-header {
+    background-color: aquamarine;
+}
+
+.main {
+    background-color: azure;
+    gap: 100px;
+    display: flex;
+}
+
+.article {
+    flex-grow: 1;
+}
+
+.aside {
+    background-color: cyan;
+    flex: 0 0 300px;
+}
+
+.main-nav-link {
+    background-color: beige;
+    padding: 10px;
+    display: block;
+}
+
+.footer {
+    background-color: darkorange;
+}

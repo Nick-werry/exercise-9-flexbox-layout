@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <meta charset="utf-8">
+       <meta name="viewport" content="width=device-width, initial-scale-1.0">
+       <link href="styles.css" rel="stylesheet">
+       <title>Flexbox</title>
+    </head>
+    <body>
+        <header class="site-header">
+        <h1>Pets</h1>
+        <p>Everyone's best friends</p>
+        <nav>
+         <ul class="site-nav">
+            <li>
+                <a href="" class="main-nav-link">Home</a>
+            </li>
+            <li>
+                <a href="" class="main-nav-link">Dogs</a>
+            </li>
+            <li>
+                <a href="" class="main-nav-link">Cats</a>
+            </li>
+            <li>
+                <a href="" class="main-nav-link">Fish</a>
+            </li>
+         </ul>
+        </nav>
+       </header>
+
+       <main class="main">
+        <article class="article">
+            <h2>About Fish</h2>
+            <p>This page is about fish</p>
+            <p>This page is using <sub>display: flex</sub> to create the two-word column sidebar in a fixed-width layout. To create this layout you need to add:</p>
+             <ul>
+                <li>Classes to their proper pages</li>
+                <li>A <sub>div</sub> to create the max-width centered layout with the class of <sub>wrapper</sub></li>
+                <li>A <sub>div</sub> to create the "flex container" which encompasses the <sub>aside</sub> and the <sub>main</sub> as the two columns</li>
+                <li>Set widths in sidebar and main that equal 100%, then use <sub>gap</sub> property in the flex container to create a space between them.</li>
+            </ul>
+            <p>You can learn more about setting up your aquarium, and whether fresh water or salt water fish are the best fit for you! Keep in mind that fresh water fish are easier to care for, which is important. Keeping fish healthy is a lot harder than you would think.</p>
+        </article>
+        <aside class="aside">
+            <h2>Quick Links for Fish</h2>
+            <ul>
+                <li>
+                    <a href="Fresh Water">Fresh Water</a>
+                </li>
+                <li>
+                    <a href="Salt Water">Salt Water</a>
+                </li>
+            </ul>
+        </aside>
+       </main>
+
+       <footer class="footer">
+         <ul>
+            <li>
+                <a href="facebook.com">Facebook</a>
+            </li>
+            <li>
+                <a href="Instragram.com">Instagram</a>
+            </li>
+            <li>
+                <a href="twitter.com">twitter</a>
+            </li>
+         </ul>
+       </footer>
+    </body>
+</html>
